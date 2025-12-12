@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Document</title>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <a href="index.html"><img src="img/logo/prog1.svg" alt=""></a>
+        </div>
+        <nav>
+            <a href="login.html">LOGIN</a>
+            <a href="index.html">INICIO</a>
+            <a href="productos.html">PRODUCTOS</a>
+            <a href="encuesta.html">AYUDANOS</a>
+            <a href="ganadores.html">GANADORES</a>
+        </nav>
+    </header>
+    <main>
+        <div id="unete">
+            <h2>¡UNETE A NOSOTROS!</h2>
+        </div>
+        <form action="index.html" method="get" class="formulario">
+            <div id="nom-ap">
+                <div>
+                    <input type="text" name="name" id="name" placeholder="Nombre">
+                </div>
+                <div>
+                    <input type="text" name="surname" id="surname" placeholder="Apellido">
+                </div>
+            </div>
+            <div class="pass">
+                <input type="password" name="contra" id="contra" placeholder="Contraseña">
+            </div>
+            <div class="pass">
+                <input type="password" name="recontra" id="recontra" placeholder="Repetir Contraseña">
+            </div>
+            <div id="numero">
+                <input type="tel" name="phone" id="phone" placeholder="Telefono" minlength="8" maxlength="11">
+            </div>
+            <div id="gmail">
+                <input type="email" name="email" id="email" placeholder="Correo Electronico">
+            </div>
+            <div id="año">
+                <label for="cumple">Fecha de Nacimiento</label><br>
+                <input type="date" name="cumple" id="cumple">
+            </div>
+            <div id="sexo">
+                <p>Sexo</p><br>
+                <input type="radio" name="sexo" id="hombre" value="hombre">
+                <label for="hombre">Hombre</label>
+                <input type="radio" name="sexo" id="mujer" value="mujer">
+                <label for="mujer">Mujer</label>
+                <input type="radio" name="sexo" id="otro" value="otro">
+                <label for="otro">Otro</label>
+            </div>
+            <div class="botones">
+                <button type="submit">Ingresar</button>
+                <button type="reset">Borrar</button>
+            </div>
+        </form>
+    </main>
+    <footer>
+        <div class="icons">
+            <a href="https://www.facebook.com"><i class="bi bi-facebook"></i></a>
+            <a href="https://x.com"><i class="bi bi-twitter-x"></i></a>
+            <a href="https://www.instagram.com"><i class="bi bi-instagram"></i></a>
+            <a href="https://www.youtube.com"><i class="bi bi-youtube"></i></a>
+            <a href="https://open.spotify.com"><i class="bi bi-spotify"></i></a>
+            <a href="https://maps.app.goo.gl"><i class="bi bi-pin-map-fill"></i></a>
+        </div>
+        <div>
+            <p>Contacto: 03835512221 | Barrio Vial, La Rioja Capital</p>
+            <p>Copyright &copy 2025 | Todos los derechos reservados</p>
+        </div>
+    </footer>
+</body>
+</html>
